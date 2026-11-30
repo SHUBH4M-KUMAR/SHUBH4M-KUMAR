@@ -22,7 +22,6 @@ Earlier at Kalpit: AI security tooling (guardrails, vulnerability assessment) fo
 
 - [job-agent](https://github.com/SHUBH4M-KUMAR/job-agent): local AI agent that searches job boards and applies using a local Ollama model, no cloud APIs
 - [Fraud-Detection-Framework (Llama2, NLP, Neo4j)](https://github.com/SHUBH4M-KUMAR/Fraud-Detection-Framework-using-Llama2-NLP-and-Neo4j-Graph-Analytics): graph analytics plus NLP for fraud detection
-- [PageYatra](https://github.com/SHUBH4M-KUMAR/PageYatra): prompt-to-React-component generator with live preview
 
 Most of my current work lives in private repos under [kalpit-labs](https://github.com/kalpit-labs).
 
